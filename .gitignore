@@ -1,0 +1,12 @@
+# Environments
+quant_env/
+
+# Linux System Folders
+.cache/
+.local/
+.config/
+
+# Python caching
+__pycache__/
+*.py[cod]
+.env
